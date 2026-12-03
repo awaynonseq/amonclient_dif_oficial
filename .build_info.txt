@@ -1,4 +1,4 @@
 version=1.24.0
-built_at=2026-12-03T01:01:18.474Z
+built_at=2026-12-03T01:18:23.626Z
 exes=AmonOT.exe
 channel=official
